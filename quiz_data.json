@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "section": "1 - Articles",
+    "question": "She started learning the piano at ___ early age.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "an"
+  },
+  {
+    "id": 2,
+    "section": "1 - Articles",
+    "question": "___ competitions can help students learn about winning and losing.",
+    "options": ["A", "An", "The", "no article"],
+    "answer": "no article"
+  },
+  {
+    "id": 3,
+    "section": "1 - Articles",
+    "question": "He spent ___ incredible amount of time studying for the test.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "an"
+  },
+  {
+    "id": 4,
+    "section": "1 - Articles",
+    "question": "I found ___ information you asked for regarding the IELTS exam.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "the"
+  },
+  {
+    "id": 5,
+    "section": "1 - Articles",
+    "question": "___ internet has completely revolutionized global communication.",
+    "options": ["A", "An", "The", "no article"],
+    "answer": "The"
+  },
+  {
+    "id": 6,
+    "section": "1 - Articles",
+    "question": "We need to find ___ better way to handle urban pollution.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "a"
+  },
+  {
+    "id": 7,
+    "section": "1 - Articles",
+    "question": "Students must learn to protect ___ environment.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "the"
+  },
+  {
+    "id": 8,
+    "section": "1 - Articles",
+    "question": "He has a phobia of ___ unknown.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "the"
+  },
+  {
+    "id": 9,
+    "section": "1 - Articles",
+    "question": "___ children often require more guidance than teenagers.",
+    "options": ["A", "An", "The", "no article"],
+    "answer": "no article"
+  },
+  {
+    "id": 10,
+    "section": "1 - Articles",
+    "question": "She gave me ___ useful advice about the speaking test.",
+    "options": ["a", "an", "the", "no article"],
+    "answer": "no article"
+  },
+  {
+    "id": 11,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "Healthy competition ___ students to perform at their best.",
+    "options": ["help", "helps", "helping"],
+    "answer": "helps"
+  },
+  {
+    "id": 12,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "A tough competition ___ children for the realities of life.",
+    "options": ["prepare", "prepares", "preparing"],
+    "answer": "prepares"
+  },
+  {
+    "id": 13,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "Currently, many ___ struggling with the new curriculum.",
+    "options": ["student are", "students are", "student is"],
+    "answer": "students are"
+  },
+  {
+    "id": 14,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "The recent data ___ that pressure can be detrimental to mental health.",
+    "options": ["show", "shows", "showing"],
+    "answer": "shows"
+  },
+  {
+    "id": 15,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "A lack of educational resources ___ a major problem in rural areas.",
+    "options": ["is", "are", "be"],
+    "answer": "is"
+  },
+  {
+    "id": 16,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "Both of the proposed solutions ___ highly effective.",
+    "options": ["was", "were", "has been"],
+    "answer": "were"
+  },
+  {
+    "id": 17,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "Neither the teacher nor the students ___ informed about the delay.",
+    "options": ["was", "were", "is"],
+    "answer": "were"
+  },
+  {
+    "id": 18,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "Everybody in the examination hall ___ required to remain silent.",
+    "options": ["is", "are", "am"],
+    "answer": "is"
+  },
+  {
+    "id": 19,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "The number of international applicants ___ increasing every year.",
+    "options": ["is", "are", "have"],
+    "answer": "is"
+  },
+  {
+    "id": 20,
+    "section": "2 - Subject-Verb Agreement",
+    "question": "A number of applicants ___ already submitted their writing samples.",
+    "options": ["has", "have", "is"],
+    "answer": "have"
+  },
+  {
+    "id": 21,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "The new government policy will strongly ___ everyone in the healthcare sector.",
+    "options": ["affect", "effect"],
+    "answer": "affect"
+  },
+  {
+    "id": 22,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "What is the long-term ___ of global warming on coastal cities?",
+    "options": ["affect", "effect"],
+    "answer": "effect"
+  },
+  {
+    "id": 23,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "Students must ___ their homework before participating in extracurriculars.",
+    "options": ["do", "make"],
+    "answer": "do"
+  },
+  {
+    "id": 24,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "It is important to ___ a good impression on the examiner.",
+    "options": ["do", "make"],
+    "answer": "make"
+  },
+  {
+    "id": 25,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "The central bank plans to ___ interest rates next quarter.",
+    "options": ["rise", "raise"],
+    "answer": "raise"
+  },
+  {
+    "id": 26,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "Sea levels will continue to ___ if emissions are not cut.",
+    "options": ["rise", "raise"],
+    "answer": "rise"
+  },
+  {
+    "id": 27,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "Please remember to ___ your identification documents to the test center.",
+    "options": ["bring", "take"],
+    "answer": "bring"
+  },
+  {
+    "id": 28,
+    "section": "3 - Effect vs Affect & Confusing Words",
+    "question": "You should ___ this document to the manager's office on the 4th floor.",
+    "options": ["bring", "take"],
+    "answer": "take"
+  },
+  {
+    "id": 29,
+    "section": "4 - Formal vs Informal",
+    "question": "Replace the informal phrase: 'According to me, reading is essential.'",
+    "options": ["In my opinion, reading is essential.", "I guess reading is essential.", "My thought is reading is essential."],
+    "answer": "In my opinion, reading is essential."
+  },
+  {
+    "id": 30,
+    "section": "4 - Formal vs Informal",
+    "question": "Replace the informal phrase: 'Pollution puts a harmful effect on health.'",
+    "options": ["Pollution does a bad thing to health.", "Pollution has a detrimental effect on health.", "Pollution gives a bad vibe to health."],
+    "answer": "Pollution has a detrimental effect on health."
+  },
+  {
+    "id": 31,
+    "section": "4 - Formal vs Informal",
+    "question": "Fix the incorrect idiom phrase: 'Regular testing will keep them in their toe.'",
+    "options": ["keep them on their toes", "hold them by their toes", "make them stand on their toe"],
+    "answer": "keep them on their toes"
+  },
+  {
+    "id": 32,
+    "section": "4 - Formal vs Informal",
+    "question": "Replace the informal phrase: 'Students shouldn't face this much pressure.'",
+    "options": ["so big pressure", "such a level of pressure", "a ton of pressure"],
+    "answer": "such a level of pressure"
+  },
+  {
+    "id": 33,
+    "section": "4 - Formal vs Informal",
+    "question": "Replace the informal phrase: 'A bunch of people think that...'",
+    "options": ["A significant number of individuals argue that...", "A lot of guys say that...", "Many dudes believe that..."],
+    "answer": "A significant number of individuals argue that..."
+  },
+  {
+    "id": 34,
+    "section": "4 - Formal vs Informal",
+    "question": "Replace the informal phrase: 'Nowadays, things are getting worse.'",
+    "options": ["In contemporary society, conditions are deteriorating.", "Right now, stuff is bad.", "Today, it is going downhill."],
+    "answer": "In contemporary society, conditions are deteriorating."
+  },
+  {
+    "id": 35,
+    "section": "4 - Formal vs Informal",
+    "question": "Replace the informal phrase: 'To sum up...'",
+    "options": ["In conclusion...", "At the end of the day...", "Wrapping it up..."],
+    "answer": "In conclusion..."
+  },
+  {
+    "id": 36,
+    "section": "4 - Formal vs Informal",
+    "question": "Replace the informal phrase: 'It is a big deal.'",
+    "options": ["It is super important.", "It is a matter of great significance.", "It is huge."],
+    "answer": "It is a matter of great significance."
+  },
+  {
+    "id": 37,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'The weather can AFFECT your mood.'",
+    "options": ["Correct", "Incorrect - should be 'effect'"],
+    "answer": "Correct"
+  },
+  {
+    "id": 38,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'She has a very COMPETITION nature.'",
+    "options": ["Correct", "Incorrect - should be 'competitive'"],
+    "answer": "Incorrect - should be 'competitive'"
+  },
+  {
+    "id": 39,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'Exams are a highly STRESSED experience for many.'",
+    "options": ["Correct", "Incorrect - should be 'stressful'"],
+    "answer": "Incorrect - should be 'stressful'"
+  },
+  {
+    "id": 40,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'We need to keep the team MOTIVATE.'",
+    "options": ["Correct", "Incorrect - should be 'motivated'"],
+    "answer": "Incorrect - should be 'motivated'"
+  },
+  {
+    "id": 41,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'Getting a band 8 is a great ACHIEVE.'",
+    "options": ["Correct", "Incorrect - should be 'achievement'"],
+    "answer": "Incorrect - should be 'achievement'"
+  },
+  {
+    "id": 42,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'Eating vegetables is highly BENEFIT for your health.'",
+    "options": ["Correct", "Incorrect - should be 'beneficial'"],
+    "answer": "Incorrect - should be 'beneficial'"
+  },
+  {
+    "id": 43,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'We must implement policies to protect the ENVIRONMENT.'",
+    "options": ["Correct", "Incorrect - should be 'environmental'"],
+    "answer": "Correct"
+  },
+  {
+    "id": 44,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'He gave a very CONFIDENCE presentation.'",
+    "options": ["Correct", "Incorrect - should be 'confident'"],
+    "answer": "Incorrect - should be 'confident'"
+  },
+  {
+    "id": 45,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'The new law had a positive AFFECT on the local economy.'",
+    "options": ["Correct", "Incorrect - should be 'effect'"],
+    "answer": "Incorrect - should be 'effect'"
+  },
+  {
+    "id": 46,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'There is fierce COMPETITIVE in the modern job market.'",
+    "options": ["Correct", "Incorrect - should be 'competition'"],
+    "answer": "Incorrect - should be 'competition'"
+  },
+  {
+    "id": 47,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'The student felt very STRESSFUL right before the speaking test.'",
+    "options": ["Correct", "Incorrect - should be 'stressed'"],
+    "answer": "Incorrect - should be 'stressed'"
+  },
+  {
+    "id": 48,
+    "section": "5 - Proofreading Vocabulary",
+    "question": "Is the capitalized word correct? 'A supportive teacher can MOTIVATED students to excel.'",
+    "options": ["Correct", "Incorrect - should be 'motivate'"],
+    "answer": "Incorrect - should be 'motivate'"
+  }
+]

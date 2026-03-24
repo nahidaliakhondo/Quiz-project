@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interactive Quiz</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; padding: 20px; }
+        #quiz-container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h2 { color: #333; }
+        .option-btn { display: block; width: 100%; padding: 12px; margin: 10px 0; background-color: #e2e8f0; border: none; border-radius: 5px; cursor: pointer; text-align: left; font-size: 16px; transition: background 0.3s; }
+        .option-btn:hover { background-color: #cbd5e1; }
+        .option-btn:disabled { cursor: not-allowed; }
+        #feedback { margin-top: 15px; font-weight: bold; font-size: 18px; }
+        #next-btn { display: none; margin-top: 20px; padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+        #next-btn:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+<div id="quiz-container">
+    <h2 id="question-text">Loading quiz...</h2>
+    <div id="options-container"></div>
+    <p id="feedback"></p>
+    <button id="next-btn">Next Question</button>
+</div>
+
+<script>
+    let quizData = [];
+    let currentQuestionIndex = 0;
+
+    // This part fetches your JSON file
+    fetch('quiz_data.json')
+        .then(response => response.json())
+        .then(data => {
+            quizData = data;
+            loadQuestion();
+        })
+        .catch(error => {
+            document.getElementById('question-text').innerText = "Error loading quiz. (See step 2 in our chat!)";
+            console.error("Error:", error);
+        });
+
+    function loadQuestion() {
+        // Check if we reached the end of the 48 questions
+        if (currentQuestionIndex >= quizData.length) {
+            document.getElementById('quiz-container').innerHTML = "<h2>You've completed the quiz!</h2>";
+            return;
+        }
+
+        const currentQ = quizData[currentQuestionIndex];
+        
+        // Show the question text
+        document.getElementById('question-text').innerText = `${currentQ.ID}. ${currentQ.question}`;
+        
+        const optionsContainer = document.getElementById('options-container');
+        optionsContainer.innerHTML = ''; // Clear old options
+        document.getElementById('feedback').innerText = ''; // Clear old feedback
+        document.getElementById('next-btn').style.display = 'none'; // Hide next button
+
+        // Handle the options (making sure it reads your JSON correctly)
+        let choices = currentQ.option || currentQ.options || []; 
+        
+        choices.forEach(choice => {
+            const btn = document.createElement('button');
+            btn.className = 'option-btn';
+            btn.innerText = choice;
+            btn.onclick = () => checkAnswer(choice, currentQ.answer, btn);
+            optionsContainer.appendChild(btn);
+        });
+    }
+
+    function checkAnswer(selected, correct, btn) {
+        // Disable all buttons so they can't click twice
+        const allButtons = document.querySelectorAll('.option-btn');
+        allButtons.forEach(b => b.disabled = true);
+
+        const feedback = document.getElementById('feedback');
+        if (selected === correct) {
+            feedback.innerText = "Correct! 🎉";
+            feedback.style.color = "green";
+            btn.style.backgroundColor = "#86efac"; // Light green
+        } else {
+            feedback.innerText = "Incorrect. The correct answer was: " + correct;
+            feedback.style.color = "red";
+            btn.style.backgroundColor = "#fca5a5"; // Light red
+        }
+        
+        // Show the Next button
+        const nextBtn = document.getElementById('next-btn');
+        nextBtn.style.display = 'block';
+        nextBtn.onclick = () => {
+            currentQuestionIndex++;
+            loadQuestion();
+        };
+    }
+</script>
+
+</body>
+</html>
